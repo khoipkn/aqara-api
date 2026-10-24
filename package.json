@@ -1,0 +1,27 @@
+{
+  "name": "aqara-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "webhook": "tsx src/webhook/server.ts",
+    "example:auth-code": "tsx src/examples/get-auth-code.ts",
+    "example:token": "tsx src/examples/exchange-token.ts",
+    "example:devices": "tsx src/examples/list-devices.ts",
+    "example:control": "tsx src/examples/control-device.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
