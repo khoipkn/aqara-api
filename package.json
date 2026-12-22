@@ -23,5 +23,7 @@
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "description": "TypeScript client and starter kit for the Aqara Open API",
+  "license": "MIT"
 }
